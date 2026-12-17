@@ -51,7 +51,6 @@ extract() {
 secrets() {
   local envfile=/dev/shm/.secrets.env
 
-  op inject --in-file "${HOME}/.secrets" > "$envfile"
-  chmod 600 "$envfile"
+  op inject --in-file "${HOME}/.secrets" --out-file "$envfile" --force
   source "$envfile"
 }
