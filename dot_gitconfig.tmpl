@@ -22,14 +22,14 @@
 [credential "https://SAT_AZURE_TOKEN@dev.azure.com"]
   helper = "!f() { echo password=$(op read op://work/dotfiles/SAT_AZURE_TOKEN); }; f"
 
-[includeIf "hasconfig:remote.*.url:git@ssh.dev.azure.com:**"]
+[includeIf "hasconfig:remote.*.url:git@ssh.dev.azure.com:*/**"]
   path = ~/.config/git/azure.gitconfig
 [includeIf "hasconfig:remote.*.url:https://*dev.azure.com/**"]
   path = ~/.config/git/azure.gitconfig
 
-[includeIf "hasconfig:remote.*.url:ssh://git@bitbucket.liberty.edu:**"]
+[includeIf "hasconfig:remote.*.url:ssh://git@bitbucket.liberty.edu:*/**"]
   path = ~/.config/git/bitbucket.gitconfig
-[includeIf "hasconfig:remote.*.url:git@bitbucket.liberty.edu:**"]
+[includeIf "hasconfig:remote.*.url:git@bitbucket.liberty.edu:*/**"]
   path = ~/.config/git/bitbucket.gitconfig
 [includeIf "hasconfig:remote.*.url:https://bitbucket.liberty.edu/**"]
   path = ~/.config/git/bitbucket.gitconfig
