@@ -13,14 +13,14 @@
 [commit]
   gpgsign = true
 
-[credential "https://CLAUDE_JIRA_TOKEN@jira.liberty.edu"]
-  helper = "!f() { echo password=$(op read op://work/dotfiles/CLAUDE_JIRA_TOKEN); }; f"
+[credential "https://SAT_JIRA_TOKEN@jira.liberty.edu"]
+  helper = "!f() { echo password=$(op read op://work/dotfiles/SAT_JIRA_TOKEN); }; f"
 
-[credential "https://CLAUDE_BITBUCKET_TOKEN@bitbucket.liberty.edu"]
-  helper = "!f() { echo password=$(op read op://work/dotfiles/CLAUDE_BITBUCKET_TOKEN); }; f"
+[credential "https://SAT_BITBUCKET_TOKEN@bitbucket.liberty.edu"]
+  helper = "!f() { echo password=$(op read op://work/dotfiles/SAT_BITBUCKET_TOKEN); }; f"
 
-[credential "https://CLAUDE_AZURE_TOKEN@dev.azure.com"]
-  helper = "!f() { echo password=$(op read op://work/dotfiles/CLAUDE_AZURE_TOKEN); }; f"
+[credential "https://SAT_AZURE_TOKEN@dev.azure.com"]
+  helper = "!f() { echo password=$(op read op://work/dotfiles/SAT_AZURE_TOKEN); }; f"
 
 [includeIf "hasconfig:remote.*.url:git@ssh.dev.azure.com:**"]
   path = ~/.config/git/azure.gitconfig
