@@ -29,6 +29,8 @@
 
 [includeIf "hasconfig:remote.*.url:ssh://git@bitbucket.liberty.edu:**"]
   path = ~/.config/git/bitbucket.gitconfig
+[includeIf "hasconfig:remote.*.url:git@bitbucket.liberty.edu:**"]
+  path = ~/.config/git/bitbucket.gitconfig
 [includeIf "hasconfig:remote.*.url:https://bitbucket.liberty.edu/**"]
   path = ~/.config/git/bitbucket.gitconfig
 
