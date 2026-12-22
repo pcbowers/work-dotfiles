@@ -6,6 +6,7 @@ fastfetch = "latest"
 fd = "latest"
 fzf = "latest"
 go = "latest"
+helm = "latest"
 java = ["temurin-17", "temurin-25"]
 jq = "latest"
 lazydocker = "latest"
